@@ -13,7 +13,6 @@ export async function generateStaticParams() {
   }
 }
 
-export default async function CaseStudyDetail({ params }) {
-  const resolvedParams = await params;
-  return <CaseStudyDetailClient slug={resolvedParams.slug} />;
+export default function CaseStudyDetail({ params }) {
+  return <CaseStudyDetailClient slug={params.slug} />;
 }
