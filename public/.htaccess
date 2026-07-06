@@ -1,0 +1,19 @@
+# Disable directory listings
+Options -Indexes
+
+# Set custom 404 error page to Next.js static 404.html
+ErrorDocument 404 /404.html
+
+# Enable rewrite engine
+RewriteEngine On
+RewriteBase /
+
+# Redirect requests without a trailing slash to trailing slash (Next.js trailingSlash: true)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_URI} !(.*)/$
+RewriteRule ^(.*)$ /$1/ [R=301,L]
+
+# Internally serve the directory's index.html
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
+RewriteRule ^(.*)/$ /$1/index.html [L]

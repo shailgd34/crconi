@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css');
+@import url('aos/dist/aos.css');
+// @import url('../libs/simplebar/simplebar.css');
+
+@import './_genral.scss';
+@import './theme.scss';
+
+// components
+@import './components/_button.scss';
+@import './components/_theme-bg';
+
+// Plugins
+@import './plugins/swiper.scss';

@@ -1,0 +1,93 @@
+// =========testimonial========= theme-1
+.testimonial-section,.blog-section {
+    .swiper-pagination-bullet {
+       width: 10px;
+       height: 10px;
+       background: rgb(78 47 218);
+    }
+ 
+    .swiper-pagination-bullet-active {
+       background: rgb(78 47 218);
+       box-shadow: 0px 0px 0px 6px #cec2f2;
+    }
+ 
+    .swiper-horizontal>.swiper-pagination-bullets .swiper-pagination-bullet,
+    .swiper-pagination-horizontal.swiper-pagination-bullets .swiper-pagination-bullet {
+       margin-right: 10px;
+       margin-left: 10px;
+    }
+ }
+ .marquee-slider{
+   .swiper-wrapper{
+      -webkit-transition-timing-function:linear!important;
+      transition-timing-function:linear!important;
+    }
+ }
+ .marquee-slider2{
+   .swiper-wrapper{
+      -webkit-transition-timing-function:linear!important;
+      transition-timing-function:linear!important;
+    }
+ }
+
+.marquee-slider2 {
+   .swiper-wrapper {
+      -webkit-transition-timing-function: linear !important;
+      transition-timing-function: linear !important;
+   }
+}
+
+.seo-slider {
+   .swiper-pagination-bullet {
+      width: 10px;
+      height: 10px;
+      background: #FF6610 !important;
+   }
+
+   .swiper-pagination-bullet-active {
+      background: #FF6610;
+      box-shadow: 0px 0px 0px 6px #ffd6be;
+   }
+
+   .swiper-horizontal>.swiper-pagination-bullets .swiper-pagination-bullet,
+   .swiper-pagination-horizontal.swiper-pagination-bullets .swiper-pagination-bullet {
+      margin-right: 10px;
+      margin-left: 10px;
+   }
+}
+
+// index4
+.client-slider {
+   .swiper-slide-active {
+      @apply scale-[1.1] opacity-[1] transition-all duration-700;
+
+      img {
+         @apply border border-white rounded-full;
+      }
+   }
+}
+
+// =========case-slider========= theme-8
+.case-slider{
+   .swiper-pagination-bullet {
+      width: 10px;
+      height: 10px;
+      background: rgb(27 108 252);
+   }
+
+   .swiper-pagination-bullet-active {
+      background: rgb(27 108 252);
+      position: relative;
+      &:before{
+         @apply absolute top-1/2 start-1/2 size-6 -translate-x-1/2 -translate-y-1/2 rounded-full;
+         content: '';
+         border: 1px solid rgb(27 108 252);
+      }
+   }
+
+   .swiper-horizontal>.swiper-pagination-bullets .swiper-pagination-bullet,
+   .swiper-pagination-horizontal.swiper-pagination-bullets .swiper-pagination-bullet {
+      margin-right: 10px;
+      margin-left: 10px;
+   }
+}

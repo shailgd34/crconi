@@ -1,0 +1,39 @@
+@layer base {
+  :root {
+    // Theme Primary Colors
+    --primary-indigo: 78 47 218;
+    --primary-indigo-hover: 46 0 255;
+    --primary-indigo-light: 237 234 251;
+    --primary-indigo-dark: 221 210 243;
+
+    --primary-pink: 251 49 137;
+    --primary-pink-hover: 255 255 255;
+
+    --primary-red: 255 10 84;
+    --primary-red-hover: 0 0 0;
+    --primary-red-light: 255 231 238;
+
+    --primary-pink-2: 251 49 137;
+    --primary-pink-2-hover: 0 0 0;
+
+    --primary-green: 16 64 65;
+    --primary-green-light: 173 255 28;
+    --primary-green-dark: 10 40 40;
+    --primary-green-hover: 255 255 255;
+
+    --primary-orange: 13 71 161;
+    --primary-orange-hover: 255 102 16;
+
+    --primary-blue: 27 108 252;
+    --primary-blue-hover: 252 204 138;
+
+    --primary-purple: 100 85 225;
+
+    // Theme Secondary Colors
+    --secondary-pink: 254 191 218;
+    --secondary-purple: 202 198 253;
+    --secondary-yellow: 255 232 164;
+    --secondary-emerald: 212 255 214;
+    --secondary-blue: 62 57 128;
+  }
+}

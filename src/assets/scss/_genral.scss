@@ -1,0 +1,32 @@
+@layer base {
+  html {
+    @apply relative scroll-smooth overflow-y-auto;
+    @apply [&::-webkit-scrollbar]:w-2;
+    @apply [&::-webkit-scrollbar-track]:bg-gray-100;
+    @apply [&::-webkit-scrollbar-thumb]:bg-gray-300;
+    @apply dark:[&::-webkit-scrollbar-track]:bg-neutral-700;
+    @apply dark:[&::-webkit-scrollbar-thumb]:bg-neutral-500;
+  }
+
+  body {
+    @apply overflow-x-hidden antialiased font-sans text-slate-950;
+  }
+
+  ::selection {
+    @apply bg-primary-indigo text-white;
+  }
+
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  .custom-backdrop {
+    backdrop-filter: blur(24px);
+  }
+
+  p {
+    @apply text-slate-700;
+  }
+}

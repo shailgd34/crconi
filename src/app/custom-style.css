@@ -1,0 +1,278 @@
+html, body {
+  overflow-x: hidden; /* Hides unwanted horizontal scroll */
+}
+
+body {
+  position: relative; /* Required for sticky to work well */
+  overflow-y: auto;   /* Allows vertical scrolling */
+  overscroll-behavior: none;
+}
+
+@media screen   and (max-width: 991px) {
+    .section-title8 h5{
+        margin-left:0px;
+    }
+    
+}
+[data-aos] {
+  opacity: 0;
+  transition-property: transform, opacity !important;
+}
+
+[data-aos].aos-animate {
+  opacity: 1;
+}
+.with-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-image: url('/assets/images/all-images/Nfl5.webp');
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: left;
+  opacity: 1; /* adjust if you want overlay effect */
+  pointer-events: none;
+  height: 30rem;
+}
+
+.wrapper {
+  position: relative; /* Ensure children and ::before stack properly */
+  z-index: 1;
+}
+
+.wrapper.angled:after, .wrapper.angled:before {
+    content: "";
+    display: block;
+    position: absolute;
+    right: 0;
+    z-index: 0;
+    border-width: 0;
+    border-style: solid;
+    border-top-color: transparent !important;
+    border-bottom-color: transparent !important;
+}
+.wrapper.angled.lower-start:after {
+    border-right-color: transparent !important;
+    border-left-width: 100vw;
+    border-bottom-width: 4rem;
+    bottom: -4rem;
+    border-color: #ffffff!important;
+}
+.wrapper.bg-soft-primary.angled:after, .wrapper.bg-soft-primary.angled:before {
+    border-color: #eff7fa;
+}
+.shape.rellax {
+    z-index: 1;
+    position: absolute;
+}
+.bg-soft-primary {
+    background-color: #eff7fa !important;
+}
+
+@media screen and (max-width: 767px) {
+  .with-bg::before{
+    background-image: none;
+  }
+  .shape.rellax{
+    display: none;
+  }
+}
+
+.bg-gradient-blend {
+    background: linear-gradient(160deg, #ffb7b7 9%, #727272 100%), radial-gradient(100% 100% at 30% 10%, #ffd1d1 0, #260000 100%), linear-gradient(180deg, #0ff 0, #fff 100%), radial-gradient(100% 100% at 70% 0, red 0, #00ffe0 100%), linear-gradient(280deg, #dbff00 0, #30f 100%);
+    background-blend-mode: screen, overlay, color-burn, color-dodge, normal;
+}
+.svg-bg {
+    display: inline-flex
+;
+    align-items: center;
+    justify-content: center;
+    backface-visibility: hidden;
+    
+}
+.svg-bg.svg-bg-lg {
+    width: 6rem;
+    height: 6rem;
+}
+.svg-bg.svg-bg-lg .icon-svg {
+    width: 2rem;
+    height: 2rem;
+}
+.privacyText p {
+    margin-bottom: 1rem;
+    
+}
+.privacyText ul li {
+   color:#334155;
+   
+}
+
+/* Preloader Styles */
+.preloader-container {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at center, #0e1326 0%, #060814 100%);
+  transition: opacity 0.6s cubic-bezier(0.77, 0, 0.175, 1), visibility 0.6s;
+  overflow: hidden;
+}
+
+.preloader-container.fade-out {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* Container to ensure perfect grid alignment */
+.preloader-loader-wrapper {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 200px;
+  height: 200px;
+}
+
+/* Outer Ring (clockwise, glowing) */
+.preloader-outer-ring {
+  grid-area: 1 / 1;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 3px solid transparent;
+  border-top-color: #605dba; /* Primary Brand Purple */
+  border-bottom-color: #00ffe0; /* Accent Cyan */
+  animation: preloader-spin-clockwise 2s linear infinite;
+  filter: drop-shadow(0 0 10px rgba(96, 93, 186, 0.45));
+}
+
+/* Inner Ring (counter-clockwise, dashed, distinct color) */
+.preloader-inner-ring {
+  grid-area: 1 / 1;
+  width: 125px;
+  height: 125px;
+  border-radius: 50%;
+  border: 2px dashed rgba(255, 255, 255, 0.15);
+  border-top-color: #ff3366; /* Magenta accent */
+  border-bottom-color: #ff3366;
+  animation: preloader-spin-counter-clockwise 1.5s linear infinite;
+  filter: drop-shadow(0 0 6px rgba(255, 51, 102, 0.3));
+}
+
+/* Glossy, glassmorphic logo wrapper */
+.preloader-logo-wrap {
+  grid-area: 1 / 1;
+  width: 90px;
+  height: 90px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(240, 240, 255, 0.9) 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 
+    0 10px 30px rgba(0, 0, 0, 0.3),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.8),
+    0 0 20px rgba(96, 93, 186, 0.2);
+  animation: preloader-logo-pulse 2s ease-in-out infinite;
+  z-index: 2;
+}
+
+.preloader-logo {
+  width: 62px;
+  height: 62px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.preloader-text-wrap {
+  margin-top: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.preloader-text {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  background: linear-gradient(90deg, #ffffff, rgba(255, 255, 255, 0.5), #ffffff);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: preloader-shimmer 2.5s linear infinite;
+}
+
+.preloader-dot {
+  width: 5px;
+  height: 5px;
+  background-color: #00ffe0;
+  border-radius: 50%;
+  animation: preloader-bounce 1.4s infinite ease-in-out both;
+  box-shadow: 0 0 6px #00ffe0;
+}
+
+.preloader-dot:nth-child(1) {
+  animation-delay: -0.32s;
+}
+
+.preloader-dot:nth-child(2) {
+  animation-delay: -0.16s;
+}
+
+@keyframes preloader-spin-clockwise {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes preloader-spin-counter-clockwise {
+  0% {
+    transform: rotate(360deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes preloader-logo-pulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 
+      0 10px 30px rgba(0, 0, 0, 0.3),
+      inset 0 0 0 1px rgba(255, 255, 255, 0.8),
+      0 0 20px rgba(96, 93, 186, 0.2);
+  }
+  50% {
+    transform: scale(1.04);
+    box-shadow: 
+      0 15px 35px rgba(0, 0, 0, 0.4),
+      inset 0 0 0 1px rgba(255, 255, 255, 0.9),
+      0 0 30px rgba(96, 93, 186, 0.4);
+  }
+}
+
+@keyframes preloader-shimmer {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+@keyframes preloader-bounce {
+  0%, 80%, 100% { 
+    transform: scale(0);
+  } 40% { 
+    transform: scale(1.0);
+  }
+}

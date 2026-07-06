@@ -1,0 +1,86 @@
+@layer components {
+  .btn {
+    @apply py-2 ps-3 pe-2 inline-flex items-center text-lg font-semibold rounded-full border;
+  }
+
+  .btn-primary1 {
+    @apply relative bg-primary-indigo text-white gap-x-2 border-transparent z-[1] hover:-translate-y-1.5 transition-all duration-[400ms];
+
+    &::before {
+      content: '';
+      @apply absolute h-full w-[1px] start-1/2 inset-y-0 rounded-full bg-primary-indigo-hover invisible opacity-0 z-[-1] transition-all duration-[400ms];
+    }
+
+    &:hover::before {
+      @apply w-full start-0 bottom-0;
+      visibility: visible;
+      opacity: 1;
+    }
+  }
+  .btn-primary2 {
+    @apply relative bg-custom-color5 text-white gap-x-2 border-transparent z-[1] hover:-translate-y-1.5 transition-all duration-[400ms] hover:border-custom-color6;
+
+    &::before {
+      content: '';
+      @apply absolute h-full w-[1px] start-1/2 inset-y-0 rounded-full bg-custom-color6 invisible opacity-0 z-[-1] transition-all duration-[400ms];
+    }
+
+    &:hover::before {
+      @apply w-full start-0 bottom-0;
+      visibility: visible;
+      opacity: 1;
+    }
+  }
+
+  .btn-primary1-icon {
+    @apply size-9 inline-flex items-center justify-center bg-white rounded-full -rotate-45 group-hover:rotate-0 transition-all duration-[400ms];
+
+    i {
+      @apply text-primary-indigo;
+    }
+  }
+   .btn-primary2-icon {
+    @apply size-9 inline-flex items-center justify-center bg-white rounded-full -rotate-45 group-hover:rotate-0 transition-all duration-[400ms];
+
+    i {
+      @apply text-custom-color5;
+    }
+    &:hover{
+      @apply text-white;
+    }
+  }
+
+  .btn-secondary1 {
+    @apply relative bg-white text-black gap-x-2 border-transparent border-primary-indigo-hover z-[2] hover:-translate-y-1.5 transition-all duration-[400ms] hover:text-white;
+
+    &::before {
+      content: '';
+      @apply absolute h-full w-[1px] start-1/2 inset-y-0 rounded-full bg-primary-indigo-hover invisible opacity-0 z-[-1] transition-all duration-[400ms];
+    }
+
+    &:hover::before {
+      @apply w-full start-0 bottom-0;
+      visibility: visible;
+      opacity: 1;
+    }
+  }
+
+  .btn-secondary1-icon {
+    @apply size-9 inline-flex items-center justify-center bg-primary-indigo rounded-full -rotate-45 group-hover:rotate-0 group-hover:bg-white transition-all duration-[400ms];
+
+    i {
+      @apply text-white group-hover:text-primary-indigo transition-all duration-[400ms];
+    }
+  }
+
+  // Add other themes below using same formatting...
+
+  // Example theme 2
+  .btn2 {
+    @apply py-3 px-4 inline-flex items-center text-lg font-bold rounded-full border;
+  }
+
+  
+
+  // etc...
+}

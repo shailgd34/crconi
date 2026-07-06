@@ -1,0 +1,718 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-indigo: 89 79 178;          /* #594FB2 */
+  --primary-indigo-hover: 67 62 230;    /* Optional hover version */
+  --primary-indigo-light: 230 227 250;  /* Optional light version */
+  --primary-indigo-dark: 47 41 112;     /* Optional dark version */
+  --primary-green-dark: 44 214 230;     /* Optional dark version */
+
+  --secondary-pink: 255 214 236;        /* Example */
+  --secondary-purple: 220 204 255;      /* Example */
+  --secondary-yellow: 255 250 205;      /* Example */
+  --secondary-emerald: 160 255 204;     /* Example */
+  --secondary-blue: 204 238 255;        /* Example */
+
+  --custom-color1: 238 231 247;
+  --custom-color2: 226 245 244;
+  --custom-color3: 15 6 59;
+  --custom-color5: 44 214 230;          /* #2CD6E6 */
+  --custom-color4: 2 6 23;              /* #020617 */ 
+  --custom-color6: 13 173 188;              /* #020617 */ 
+
+  --primary-green: 11 217 127;          /* #0BD97F */
+}
+
+@layer base {
+  h1 {
+    @apply text-5xl font-bold;
+  }
+  h2 {
+    @apply text-4xl font-semibold;
+  }
+  h3 {
+    @apply text-3xl font-medium;
+  }
+  h4 {
+    @apply text-2xl font-normal;
+  }
+  h5 {
+    @apply text-xl font-light;
+  }
+  h6 {
+    @apply text-lg font-extralight;
+  }
+  p{
+  @apply text-base font-normal;
+  }
+}
+.bg-dot {
+  background-size: 0.75rem 0.75rem;
+}
+
+
+
+@font-face {
+  font-family: 'TT Commons';
+  src: url('/assets/fonts/TT Commons Black.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'TT Commons';
+  src: url('/assets/fonts/TT Commons Black Italic.otf') format('opentype');
+  font-weight: 900;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'TT Commons';
+  src: url('/assets/fonts/TT Commons Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'TT Commons';
+  src: url('/assets/fonts/TT Commons Bold Italic.otf') format('opentype');
+  font-weight: 700;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'TT Commons';
+  src: url('/assets/fonts/TT Commons DemiBold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'TT Commons';
+  src: url('/assets/fonts/TT Commons DemiBold Italic.otf') format('opentype');
+  font-weight: 600;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'TT Commons';
+  src: url('/assets/fonts/TT Commons ExtraBold.otf') format('opentype');
+  font-weight: 800;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'TT Commons';
+  src: url('/assets/fonts/TT Commons ExtraBold Italic.otf') format('opentype');
+  font-weight: 800;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'TT Commons';
+  src: url('/assets/fonts/TT Commons ExtraLight.otf') format('opentype');
+  font-weight: 200;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'TT Commons';
+  src: url('/assets/fonts/TT Commons ExtraLight Italic.otf') format('opentype');
+  font-weight: 200;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'TT Commons';
+  src: url('/assets/fonts/TT Commons Italic.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'TT Commons';
+  src: url('/assets/fonts/TT Commons Light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'TT Commons';
+  src: url('/assets/fonts/TT Commons Light Italic.otf') format('opentype');
+  font-weight: 300;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'TT Commons';
+  src: url('/assets/fonts/TT Commons Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'TT Commons';
+  src: url('/assets/fonts/TT Commons Medium Italic.otf') format('opentype');
+  font-weight: 500;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'TT Commons';
+  src: url('/assets/fonts/TT Commons Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'TT Commons';
+  src: url('/assets/fonts/TT Commons Thin.otf') format('opentype');
+  font-weight: 100;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'TT Commons';
+  src: url('/assets/fonts/TT Commons Thin Italic.otf') format('opentype');
+  font-weight: 100;
+  font-style: italic;
+}
+/* global.css or module css */
+.custom-swiper .swiper-pagination {
+  bottom: 0px !important; /* Push it into view */
+  top: auto !important;
+  left: 0;
+  right: 0;
+  text-align: left;
+  margin-top: 0 !important; /* Reset if pushing it down too far */
+}
+/* global.css or a module */
+.case-slider.custom-swiper{
+  padding-bottom: 40px!important;
+}
+.case-slider .swiper-pagination-bullet{
+  background: #433EE6!important;
+}
+.case-slider .swiper-pagination-bullet-active:before{
+  border-color:#433EE6!important;
+}
+.underline-3.style-3.yellow:after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 205 9.37'%3E%3Cpath fill='%23fab758' d='M202.47,9.37A1191.26,1191.26,0,0,0,1.79,7.48,1.67,1.67,0,0,1,0,5.92H0A1.76,1.76,0,0,1,1.63,4.21c67-5.71,133.83-5.43,200.8-.27A2.75,2.75,0,0,1,205,6.88h0A2.6,2.6,0,0,1,202.47,9.37Z'/%3E%3C/svg%3E");
+}
+.yellow:after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 208.01 8.3'%3E%3Cpath fill='%23fab758' d='M64.42,2.42Q42.78,1.46,21.19,0c-2.8-.19-4.09.89-3.87,2L3.92,1.87c-5.13-.05-5.28,3.87-.12,3.92l60.49.55c46.63,2.08,93.34,2.51,139.81,1.27,5-.13,5.39-3.87.13-3.92Z'/%3E%3C/svg%3E");
+}
+.underline-3.style-3.green:after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 205 9.37'%3E%3Cpath fill='%2345c4a0' d='M202.47,9.37A1191.26,1191.26,0,0,0,1.79,7.48,1.67,1.67,0,0,1,0,5.92H0A1.76,1.76,0,0,1,1.63,4.21c67-5.71,133.83-5.43,200.8-.27A2.75,2.75,0,0,1,205,6.88h0A2.6,2.6,0,0,1,202.47,9.37Z'/%3E%3C/svg%3E");
+}
+.cursor-light a {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='50' height='50' viewBox='0 0 50 50'%3E%3Cdefs%3E%3Cstyle%3E.cls-1%7Bfill:%23fff;opacity:0.9;%7D.cls-2%7Bfill:%23262b32;%7D%3C/style%3E%3C/defs%3E%3Ccircle class='cls-1' cx='25' cy='25' r='25'/%3E%3Cpath class='cls-2' d='M21.79,26.79,17,31.59V30a1,1,0,0,0-2,0v4a1,1,0,0,0,.08.38,1,1,0,0,0,.54.54A1,1,0,0,0,16,35h4a1,1,0,0,0,0-2H18.41l4.8-4.79a1,1,0,0,0-1.42-1.42Z'/%3E%3Cpath class='cls-2' d='M34.92,15.62a1,1,0,0,0-.54-.54A1,1,0,0,0,34,15H30a1,1,0,0,0,0,2h1.59l-4.8,4.79a1,1,0,0,0,0,1.41h0a1,1,0,0,0,1.41,0h0L33,18.41V20a1,1,0,0,0,2,0V16A1,1,0,0,0,34.92,15.62Z'/%3E%3C/svg%3E"),
+    auto;
+}
+.cursor-dark a {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='50' height='50' viewBox='0 0 50 50'%3E%3Cdefs%3E%3Cstyle%3E.cls-1%7Bfill:%23262b32;opacity:0.9;%7D.cls-2%7Bfill:%23fff;%7D%3C/style%3E%3C/defs%3E%3Ccircle class='cls-1' cx='25' cy='25' r='25'/%3E%3Cpath class='cls-2' d='M21.79,26.79,17,31.59V30a1,1,0,0,0-2,0v4a1,1,0,0,0,.08.38,1,1,0,0,0,.54.54A1,1,0,0,0,16,35h4a1,1,0,0,0,0-2H18.41l4.8-4.79a1,1,0,0,0-1.42-1.42Z'/%3E%3Cpath class='cls-2' d='M34.92,15.62a1,1,0,0,0-.54-.54A1,1,0,0,0,34,15H30a1,1,0,0,0,0,2h1.59l-4.8,4.79a1,1,0,0,0,0,1.41h0a1,1,0,0,0,1.41,0h0L33,18.41V20a1,1,0,0,0,2,0V16A1,1,0,0,0,34.92,15.62Z'/%3E%3C/svg%3E"),
+    auto;
+}
+.cursor-primary a {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='50' height='50' viewBox='0 0 50 50'%3E%3Cdefs%3E%3Cstyle%3E.cls-1%7Bfill:%233f78e0;opacity:0.9;%7D.cls-2%7Bfill:%23fff;%7D%3C/style%3E%3C/defs%3E%3Ccircle class='cls-1' cx='25' cy='25' r='25'/%3E%3Cpath class='cls-2' d='M21.79,26.79,17,31.59V30a1,1,0,0,0-2,0v4a1,1,0,0,0,.08.38,1,1,0,0,0,.54.54A1,1,0,0,0,16,35h4a1,1,0,0,0,0-2H18.41l4.8-4.79a1,1,0,0,0-1.42-1.42Z'/%3E%3Cpath class='cls-2' d='M34.92,15.62a1,1,0,0,0-.54-.54A1,1,0,0,0,34,15H30a1,1,0,0,0,0,2h1.59l-4.8,4.79a1,1,0,0,0,0,1.41h0a1,1,0,0,0,1.41,0h0L33,18.41V20a1,1,0,0,0,2,0V16A1,1,0,0,0,34.92,15.62Z'/%3E%3C/svg%3E"),
+    auto;
+}
+
+.card {
+  @apply shadow-[0_0_0_0.05rem_rgba(8,60,130,0.06),0_0_1.25rem_rgba(30,34,40,0.04)] text-inherit border-0;
+}
+.card[class*="bg-"] {
+  @apply shadow-none;
+}
+.card-img-top img {
+  @apply rounded-t-[0.4rem];
+}
+.card-img-top .plyr {
+  @apply rounded-br-none rounded-bl-none;
+}
+.plyr {
+  @apply relative z-[2] rounded-[0.4rem];
+}
+[class*="card-border-"] {
+  @apply relative;
+}
+[class*="card-border-"]:after {
+  @apply content-[""] absolute;
+}
+.card-border-top:after {
+  @apply border-b-[calc(.4rem_-_4px)] rounded-t-[0.4rem] border-t-4 border-t-inherit border-b-transparent top-0 inset-x-0;
+  border-top-style: solid;
+  border-bottom-style: solid;
+}
+.card-border-top[class*="border-soft-"]:after {
+  @apply border-b-[calc(.4rem_-_6px)] border-t-[6px];
+}
+.card-border-bottom:after {
+  @apply border-t-[calc(.4rem_-_4px)] rounded-br-[0.4rem] rounded-bl-[0.4rem] border-t-transparent border-b-4 border-b-inherit bottom-0 inset-x-0;
+  border-bottom-style: solid;
+  border-top-style: solid;
+}
+.card-border-bottom[class*="border-soft-"]:after {
+  @apply border-t-[calc(.4rem_-_6px)] border-b-[6px];
+}
+.card-border-start:after {
+  @apply border-r-[calc(.4rem_-_4px)] rounded-tl-[0.4rem] rounded-bl-[0.4rem] border-l-4 border-l-inherit border-r-transparent left-0 inset-y-0;
+  border-left-style: solid;
+  border-right-style: solid;
+}
+.card-border-start[class*="border-soft-"]:after {
+  @apply !border-r-[calc(.4rem_-_6px)] !border-l-[6px];
+}
+.card-border-end:after {
+  @apply border-l-[calc(.4rem_-_4px)] rounded-tr-[0.4rem] rounded-br-[0.4rem] border-l-transparent border-r-4 border-r-inherit right-0 inset-y-0;
+  border-right-style: solid;
+  border-left-style: solid;
+}
+.card-border-end[class*="border-soft-"]:after {
+  @apply border-l-[calc(.4rem_-_6px)] border-r-[6px];
+}
+.container-card > .card,
+.container-card > .card.image-wrapper:before {
+  @apply rounded-none;
+}
+.accordion-wrapper .card.plain {
+  @apply shadow-none mb-0 border-0 bg-inherit;
+}
+.accordion-wrapper .card.plain .card-body {
+  @apply pl-[1.1rem] pr-0 py-0 pb-4;
+}
+.accordion-wrapper .card.plain .card-header {
+  @apply pt-0 pb-[0.8rem] px-0;
+}
+.accordion-wrapper .card.plain .card-header button {
+  @apply pl-[0rem] pr-0 py-0 before:left-0;
+}
+.accordion-wrapper .card-header button {
+  @apply cursor-pointer w-full text-left text-[0.85rem] font-semibold text-primary-indigo transition-all duration-[150ms] ease-in-out m-0 pl-4 pr-0 py-0 border-0 motion-reduce:transition-none before:absolute before:content-["\e932"] before:text-[1.15rem] before:font-normal before:w-4 before:mt-[-0.25rem] before:ml-[-0.3rem] before:inline-block before:text-[#3f78e0] before:left-[1.3rem] bg-inherit;
+}
+.accordion-wrapper .card-header button.collapsed {
+  @apply text-[#343f52] before:content-["\e92d"];
+}
+.accordion-item.icon .card-body {
+  @apply pl-[2.8rem] pr-5 pt-0 pb-1;
+}
+.accordion-item.icon button {
+  @apply flex items-center pl-6 pr-0 py-0 before:hidden;
+}
+.accordion-item.icon button > span {
+  @apply absolute left-[1.3rem];
+}
+.accordion-item.icon button > span i {
+  @apply text-[1rem];
+}
+.collapse-link {
+  @apply text-[0.85rem] font-bold text-[#3f78e0] before:content-["\e932"] before:text-[1.15rem] before:font-normal before:w-4 before:ml-[-0.3rem] before:inline-block before:mr-[0.4rem] hover:text-[#3f78e0];
+}
+
+.collapse-link.collapsed {
+  @apply text-[#343f52] before:content-["\e92d"];
+}
+.accordion-collapse > .card-footer {
+  @apply p-0 bg-[#273444];
+}
+.solid-duo.text-grape-fuchsia .fill-primary {
+  @apply fill-[#605dba];
+}
+.solid-duo.text-grape-fuchsia .fill-secondary {
+  @apply fill-[#f857a6];
+}
+.solid-duo.text-grape-green .fill-primary {
+  @apply fill-[#605dba];
+}
+.solid-duo.text-grape-green .fill-secondary {
+  @apply fill-[#94dd8e];
+}
+.solid-duo.text-navy-sky .fill-primary {
+  @apply fill-[#414b64];
+}
+.solid-duo.text-navy-sky .fill-secondary {
+  @apply fill-[#5eb9f0];
+}
+.solid-duo.text-blue-pink .fill-primary {
+  @apply fill-[#3f78e0];
+}
+.solid-duo.text-purple-aqua .fill-secondary {
+  @apply fill-[#8ce0f1];
+}
+.solid-duo.text-blue-pink .fill-secondary {
+  @apply fill-[#fc7eb9];
+}
+.solid-duo.text-green-fuchsia .fill-primary {
+  @apply fill-[#8ed882];
+}
+.solid-duo.text-green-fuchsia .fill-secondary {
+  @apply fill-[#e668b3];
+}
+.solid-duo.text-grape-yellow .fill-primary {
+  @apply fill-[#605dba];
+}
+.solid-duo.text-grape-yellow .fill-secondary {
+  @apply fill-[#fab758];
+}
+.solid-duo.text-sky-pink .fill-primary {
+  @apply fill-[#5eb9f0];
+}
+.progress-list .progressbar svg path {
+  @apply rounded-2xl;
+}
+.progress-list .progressbar.line svg {
+  @apply h-[0.3rem];
+}
+.progressbar.semi-circle .progressbar-text {
+  @apply absolute w-full h-full text-[2rem] leading-none flex items-end justify-center text-[#343f52] m-0 left-0 top-0 after:content-["%"] after:block after:text-[1rem] after:pl-[0.01rem] after:pb-[0.1rem];
+}
+.progressbar svg path:first-child {
+  @apply stroke-[rgba(30,34,40,0.06)];
+}
+.progressbar.blue svg path:last-child {
+  @apply stroke-[color:#3f78e0];
+}
+.progressbar.semi-circle.blue svg path:first-child {
+  @apply stroke-[rgba(63,120,224,0.1)];
+}
+.progressbar.sky svg path:last-child {
+  @apply stroke-[#5eb9f0];
+}
+.progressbar.semi-circle.sky svg path:first-child {
+  @apply stroke-[rgba(94,185,240,0.1)];
+}
+.progressbar.purple svg path:last-child {
+  @apply stroke-[#747ed1];
+}
+.progressbar.semi-circle.purple svg path:first-child {
+  @apply stroke-[rgba(116,126,209,0.1)];
+}
+.progressbar.grape svg path:last-child {
+  @apply stroke-[#605dba];
+}
+.progressbar.semi-circle.grape svg path:first-child {
+  @apply stroke-[rgba(96,93,186,0.1)];
+}
+.progressbar.violet svg path:last-child {
+  @apply stroke-[#a07cc5];
+}
+.progressbar.semi-circle.violet svg path:first-child {
+  @apply stroke-[rgba(160,124,197,0.1)];
+}
+.progressbar.pink svg path:last-child {
+  @apply stroke-[#d16b86];
+}
+.progressbar.semi-circle.pink svg path:first-child {
+  @apply stroke-[rgba(209,107,134,0.1)];
+}
+.progressbar.fuchsia svg path:last-child {
+  @apply stroke-[#e668b3];
+}
+.progressbar.semi-circle.fuchsia svg path:first-child {
+  @apply stroke-[rgba(230,104,179,0.1)];
+}
+.progressbar.red svg path:last-child {
+  @apply stroke-[#e2626b];
+}
+.progressbar.semi-circle.red svg path:first-child {
+  @apply stroke-[rgba(226,98,107,0.1)];
+}
+.progressbar.orange svg path:last-child {
+  @apply stroke-[#f78b77];
+}
+.progressbar.semi-circle.orange svg path:first-child {
+  @apply stroke-[rgba(247,139,119,0.1)];
+}
+.progressbar.yellow svg path:last-child {
+  @apply stroke-[#fab758];
+}
+.progressbar.semi-circle.yellow svg path:first-child {
+  @apply stroke-[rgba(250,183,88,0.1)];
+}
+.progressbar.green svg path:last-child {
+  @apply stroke-[color:#45c4a0];
+}
+.progressbar.semi-circle.green svg path:first-child {
+  @apply stroke-[rgba(69,196,160,0.1)];
+}
+.progressbar.leaf svg path:last-child {
+  @apply stroke-[#7cb798];
+}
+.progressbar.semi-circle.leaf svg path:first-child {
+  @apply stroke-[rgba(124,183,152,0.1)];
+}
+.progressbar.aqua svg path:last-child {
+  @apply stroke-[#54a8c7];
+}
+.progressbar.semi-circle.aqua svg path:first-child {
+  @apply stroke-[rgba(84,168,199,0.1)];
+}
+.progressbar.navy svg path:last-child {
+  @apply stroke-[#343f52];
+}
+.progressbar.semi-circle.navy svg path:first-child {
+  @apply stroke-[rgba(52,63,82,0.1)];
+}
+.progressbar.ash svg path:last-child {
+  @apply stroke-[#9499a3];
+}
+.progressbar.semi-circle.ash svg path:first-child {
+  @apply stroke-[rgba(148,153,163,0.1)];
+}
+.progressbar.white svg path:last-child {
+  @apply stroke-white;
+}
+.progressbar.semi-circle.white svg path:first-child {
+  @apply stroke-[rgba(255,255,255,0.1)];
+}
+.progressbar.light svg path:last-child {
+  @apply stroke-[color:#fefefe];
+}
+.progressbar.semi-circle.light svg path:first-child {
+  @apply stroke-[rgba(254,254,254,0.1)];
+}
+.progressbar.gray svg path:last-child {
+  @apply stroke-[#f6f7f9];
+}
+.progressbar.semi-circle.gray svg path:first-child {
+  @apply stroke-[rgba(246,247,249,0.1)];
+}
+.progressbar.dark svg path:last-child {
+  @apply stroke-[#262b32];
+}
+.progressbar.semi-circle.dark svg path:first-child {
+  @apply stroke-[rgba(38,43,50,0.1)];
+}
+.progressbar.primary svg path:last-child {
+  @apply stroke-[#3f78e0];
+}
+.progressbar.aqua svg path:last-child {
+  @apply stroke-[#54a8c7];
+}
+.progressbar.semi-circle.primary svg path:first-child {
+  @apply stroke-[rgba(63,120,224,0.1)];
+}
+.progressbar.soft-blue svg path:last-child {
+  @apply stroke-[#8caeec];
+}
+.progressbar.semi-circle.soft-blue svg path:first-child {
+  @apply stroke-[rgba(63,120,224,0.1)];
+}
+.progressbar.soft-sky svg path:last-child {
+  @apply stroke-[#9ed5f6];
+}
+.progressbar.semi-circle.soft-sky svg path:first-child {
+  @apply stroke-[rgba(94,185,240,0.1)];
+}
+.progressbar.soft-purple svg path:last-child {
+  @apply stroke-[#acb2e3];
+}
+.progressbar.semi-circle.soft-purple svg path:first-child {
+  @apply stroke-[rgba(116,126,209,0.1)];
+}
+.progressbar.soft-grape svg path:last-child {
+  @apply stroke-[#a09ed6];
+}
+.progressbar.semi-circle.soft-grape svg path:first-child {
+  @apply stroke-[rgba(96,93,186,0.1)];
+}
+.progressbar.soft-violet svg path:last-child {
+  @apply stroke-[#c6b0dc];
+}
+.progressbar.semi-circle.soft-violet svg path:first-child {
+  @apply stroke-[rgba(160,124,197,0.1)];
+}
+.progressbar.soft-pink svg path:last-child {
+  @apply stroke-[#e3a6b6];
+}
+.progressbar.semi-circle.soft-pink svg path:first-child {
+  @apply stroke-[rgba(209,107,134,0.1)];
+}
+.progressbar.soft-fuchsia svg path:last-child {
+  @apply stroke-[#f0a4d1];
+}
+.progressbar.semi-circle.soft-fuchsia svg path:first-child {
+  @apply stroke-[rgba(230,104,179,0.1)];
+}
+.progressbar.soft-red svg path:last-child {
+  @apply stroke-[#eea1a6];
+}
+.progressbar.semi-circle.soft-red svg path:first-child {
+  @apply stroke-[rgba(226,98,107,0.1)];
+}
+.progressbar.soft-orange svg path:last-child {
+  @apply stroke-[#fab9ad];
+}
+.progressbar.semi-circle.soft-orange svg path:first-child {
+  @apply stroke-[rgba(247,139,119,0.1)];
+}
+.progressbar.soft-yellow svg path:last-child {
+  @apply stroke-[#fcd49b];
+}
+.progressbar.semi-circle.soft-yellow svg path:first-child {
+  @apply stroke-[rgba(250,183,88,0.1)];
+}
+.progressbar.soft-green svg path:last-child {
+  @apply stroke-[#8fdcc6];
+}
+.progressbar.semi-circle.soft-green svg path:first-child {
+  @apply stroke-[rgba(69,196,160,0.1)];
+}
+.progressbar.soft-leaf svg path:last-child {
+  @apply stroke-[#b0d4c1];
+}
+.progressbar.semi-circle.soft-leaf svg path:first-child {
+  @apply stroke-[rgba(124,183,152,0.1)];
+}
+.progressbar.soft-aqua svg path:last-child {
+  @apply stroke-[#98cbdd];
+}
+.progressbar.semi-circle.soft-aqua svg path:first-child {
+  @apply stroke-[rgba(84,168,199,0.1)];
+}
+.progressbar.soft-navy svg path:last-child {
+  @apply stroke-[#858c97];
+}
+.progressbar.semi-circle.soft-navy svg path:first-child {
+  @apply stroke-[rgba(52,63,82,0.1)];
+}
+.progressbar.soft-ash svg path:last-child {
+  @apply stroke-[#bfc2c8];
+}
+.progressbar.semi-circle.soft-ash svg path:first-child {
+  @apply stroke-[rgba(148,153,163,0.1)];
+}
+img.svg-inject {
+  @apply invisible;
+}
+.icon-svg {
+  @apply w-12 h-12;
+}
+.svg-bg {
+  @apply inline-flex items-center justify-center w-12 h-12;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+.svg-bg .icon-svg {
+  @apply w-[1.3rem] h-[1.3rem];
+}
+.svg-bg.svg-bg-lg {
+  @apply w-16 h-16;
+}
+.svg-bg.svg-bg-lg .icon-svg {
+  @apply w-6 h-6;
+}
+.lineal-fill {
+  @apply fill-[#8caeec];
+}
+.lineal-stroke {
+  @apply fill-[#36496d];
+}
+.text-primary .lineal-fill {
+  @apply fill-[#8caeec];
+}
+.text-blue .lineal-fill {
+  @apply fill-[#8caeec];
+}
+.text-sky .lineal-fill {
+  @apply fill-[#9ed5f6];
+}
+.text-purple .lineal-fill {
+  @apply fill-[#acb2e3];
+}
+.text-grape .lineal-fill {
+  @apply fill-[#a09ed6];
+}
+.text-violet .lineal-fill {
+  @apply fill-[#c6b0dc];
+}
+.text-pink .lineal-fill {
+  @apply fill-[#e3a6b6];
+}
+.text-fuchsia .lineal-fill {
+  @apply fill-[#f0a4d1];
+}
+.text-red .lineal-fill {
+  @apply fill-[#eea1a6];
+}
+.text-orange .lineal-fill {
+  @apply fill-[#fab9ad];
+}
+.text-yellow .lineal-fill {
+  @apply fill-[#fcd49b];
+}
+.text-green .lineal-fill {
+  @apply fill-[#8fdcc6];
+}
+.text-leaf .lineal-fill {
+  @apply fill-[#b0d4c1];
+}
+.text-aqua .lineal-fill {
+  @apply fill-[#98cbdd];
+}
+.text-navy .lineal-fill {
+  @apply fill-[#858c97];
+}
+.text-ash .lineal-fill {
+  @apply fill-[#bfc2c8];
+}
+.shape.grape .svg-fill {
+  @apply fill-[#605dba];
+}
+.shape.fuchsia .svg-fill {
+  @apply fill-[#e668b3];
+}
+.shape.violet .svg-fill {
+  @apply fill-[#a07cc5];
+}
+.shape.yellow .svg-fill {
+  @apply fill-[#fab758];
+}
+.shape.leaf .svg-fill {
+  @apply fill-[#7cb798];
+}
+.shape.pale-primary .svg-fill {
+  @apply fill-[#e0e9fa];
+}
+.text-fuchsia .lineal-fill {
+  @apply fill-[#f0a4d1];
+}
+.text-aqua .lineal-fill {
+  @apply fill-[#98cbdd];
+}
+.text-yellow .lineal-fill {
+  @apply fill-[#fcd49b];
+}
+.text-leaf .lineal-fill {
+  @apply fill-[#b0d4c1];
+}
+.text-orange .lineal-fill {
+  @apply fill-[#fab9ad];
+}
+.text-grape .lineal-fill {
+  @apply fill-[#a09ed6];
+}
+@media screen and (max-width: 768px) {
+  .section-title8 h5 {
+    margin-left: 40px !important;
+  }
+  
+}
+
+.gradient-8 {
+    background-image: linear-gradient(0deg, #2c46a7, #3757c4);
+}
+
+.bg-lines:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url("../../public//assets/images//bg/lines.png") no-repeat center center;
+    background-size: cover;
+    pointer-events: none;
+}
